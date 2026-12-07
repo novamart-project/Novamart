@@ -1021,7 +1021,7 @@ let products=[];
 let history=[];
 let authToken=sessionStorage.getItem("novamart_token")||"";
 let currentUser=null;
-const API_BASE="https://novamart-backend-production-6256.up.railway.app";
+const API_BASE="http://localhost:3000";
 
 async function apiRequest(path, options={}) {
   const headers={"Content-Type":"application/json",...(options.headers||{})};
